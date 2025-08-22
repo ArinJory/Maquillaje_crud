@@ -1,5 +1,5 @@
 <?php
-
+session_start();
 use CodeIgniter\Boot;
 use Config\Paths;
 
